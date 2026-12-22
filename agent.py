@@ -1,7 +1,14 @@
 import re
 import sqlite3
 
-LLM_API_KEY = "q7Xm2Lp9Vt4Rk8Zc1Nd6Hs3Wb5Jf0Ga"  # fake, for this lab only
+# LLM_API_KEY = "q7Xm2Lp9Vt4Rk8Zc1Nd6Hs3Wb5Jf0Ga"  # fake, for this lab only
+# solution 1 : 
+LLM_API_KEY = os.environ.get("LLM_API_KEY", "")
+
+# solution 2 in YAML File:
+#env:
+ # LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+
 REFUNDS = []
 
 
